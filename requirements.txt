@@ -1,0 +1,21 @@
+# LangChain ecosystem — pinned to compatible modern versions
+langchain-core>=1.4.0
+langchain-community>=0.3.0
+langchain-ollama>=1.1.0
+langchain-huggingface>=1.2.0
+langchain-text-splitters>=0.3.0
+
+# Vector store
+chromadb>=0.5.0
+
+# Embeddings + PDF
+sentence-transformers>=3.0.0
+pypdf>=4.0.0
+
+# API server
+fastapi>=0.100.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# Ollama client
+ollama>=0.6.1
